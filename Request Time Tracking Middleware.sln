@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Request Time Tracking Middleware", "Request Time Tracking Middleware\Request Time Tracking Middleware.csproj", "{E21CBA7E-66F2-4688-9AA5-5A6279837ECE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E21CBA7E-66F2-4688-9AA5-5A6279837ECE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E21CBA7E-66F2-4688-9AA5-5A6279837ECE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E21CBA7E-66F2-4688-9AA5-5A6279837ECE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E21CBA7E-66F2-4688-9AA5-5A6279837ECE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F5673A28-CEEA-47D0-AC9D-01C70F172835}
+	EndGlobalSection
+EndGlobal
