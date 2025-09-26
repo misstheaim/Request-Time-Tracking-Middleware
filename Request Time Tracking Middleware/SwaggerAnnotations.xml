@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Request Time Tracking Middleware</name>
+    </assembly>
+    <members>
+        <member name="P:Request_Time_Tracking_Middleware.Models.Profile.PhoneNumber">
+            <example>1-800-123-4567</example>
+        </member>
+    </members>
+</doc>
