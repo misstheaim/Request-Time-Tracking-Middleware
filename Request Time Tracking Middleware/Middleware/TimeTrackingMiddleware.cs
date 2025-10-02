@@ -13,15 +13,17 @@ public class TimeTrackingMiddleware
     public async Task InvokeAsync(HttpContext context)
     {
         var watch = System.Diagnostics.Stopwatch.StartNew();
+        var startTime = DateTime.Now;
 
         await _next(context);
 
         watch.Stop();
 
-        var endTime = new TimeSpan(watch.ElapsedTicks);
+        var elapsedTime = new TimeSpan(watch.ElapsedTicks);
+        var endTime = startTime.Add(elapsedTime);
         var url = context.Request.GetDisplayUrl();
 
-        Log.Information("Request to {url} processed in {processingTime} ms", url, endTime.TotalMilliseconds);
+        Log.Information("Request to {url} processed in {processingTime} ms; start time: {startTime} - end time: {endTime}", url, elapsedTime.TotalMilliseconds, startTime.ToString("HH:mm:ss:ffffff"), endTime.ToString("HH:mm:ss:ffffff"));
     }
 }
 

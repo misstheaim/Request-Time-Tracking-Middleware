@@ -34,20 +34,20 @@ public class ProfileController : ControllerBase
     [Route("[action]")]
     public ActionResult<bool> AddProfile(Profile profile)
     {
-        return DataBase.AddProfile(profile) ? Ok(true) : BadRequest();
+        return DataBase.AddProfile(profile) ? Created() : BadRequest();
     }
 
     [HttpPut]
     [Route("[action]/{id:int}")]
     public ActionResult<bool> UpdateProfile(Profile profile, int id)
     {
-        return DataBase.UpdateProfile(profile, id) ? Ok(true) : NotFound();
+        return DataBase.UpdateProfile(profile, id) ? NoContent() : NotFound();
     }
 
     [HttpDelete]
     [Route("[action]/{id:int}")]
     public ActionResult<bool> DeleteProfile(int id)
     {   
-        return DataBase.RemoveProfile(id) ? Ok(true) : NotFound();
+        return DataBase.RemoveProfile(id) ? NoContent() : NotFound();
     }
 }
